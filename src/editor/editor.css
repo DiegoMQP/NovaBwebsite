@@ -1,0 +1,166 @@
+.editor {
+  display: grid;
+  gap: 20px;
+  max-width: 1400px;
+  padding-block: max(24px, env(safe-area-inset-top)) max(40px, env(safe-area-inset-bottom));
+}
+
+.editor h1 {
+  font-size: clamp(1.75rem, 1.4rem + 1.6vw, 2.75rem);
+  font-weight: 900;
+  line-height: 1.1;
+}
+
+.editor header p {
+  margin-top: 6px;
+}
+
+.editor h2 {
+  font-size: 1.375rem;
+}
+
+.editor input,
+.editor select,
+.editor textarea {
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 2px solid var(--linea);
+  border-radius: var(--radio);
+  background: var(--blanco);
+  color: var(--negro);
+  font: inherit;
+}
+
+.editor i {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  border: 1.5px solid var(--negro);
+  border-radius: 5px;
+}
+
+/* Siempre a la mano mientras se pinta. */
+.editor__pinceles {
+  position: sticky;
+  top: env(safe-area-inset-top);
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+  margin-inline: -20px;
+  padding: 10px 20px;
+  background: var(--negro);
+  color: var(--blanco);
+}
+
+.editor__precios,
+.editor__pinceles form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.editor__pinceles form input {
+  width: 130px;
+  color: var(--negro);
+}
+
+.editor__pinceles .boton {
+  min-height: 44px;
+  padding-inline: 16px;
+}
+
+.pincel {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 6px 12px;
+  border: 2px solid #666;
+  border-radius: var(--radio);
+  font-weight: 700;
+}
+
+.pincel[aria-pressed='true'] {
+  border-color: var(--amarillo);
+  background: var(--blanco);
+  color: var(--negro);
+}
+
+.editor__pinceles :focus-visible {
+  outline-color: var(--amarillo);
+}
+
+.editor__rejilla {
+  display: grid;
+  gap: 24px;
+}
+
+.editor__mapa {
+  z-index: 0;
+  height: min(100vw, 72vh);
+  border-radius: 16px;
+  font: inherit;
+}
+
+.editor__mapa path {
+  cursor: pointer;
+}
+
+.editor__mapa path:focus {
+  outline: none;
+}
+
+.editor__mapa .leaflet-tooltip {
+  font: inherit;
+  font-size: 0.9375rem;
+  font-weight: 700;
+}
+
+.editor__lista {
+  display: grid;
+  align-content: start;
+  gap: 10px;
+  min-width: 0;
+}
+
+.editor__lista ul {
+  max-height: 60vh;
+  overflow-y: auto;
+}
+
+.editor__lista li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-block: 5px;
+  border-bottom: 1px solid var(--linea);
+}
+
+.editor__lista label {
+  flex: 1;
+  min-width: 0;
+  line-height: 1.25;
+}
+
+.editor__resultado {
+  display: grid;
+  gap: 12px;
+}
+
+.editor__acciones {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 20px;
+}
+
+@media (min-width: 900px) {
+  .editor__rejilla {
+    grid-template-columns: minmax(0, 1fr) 360px;
+  }
+
+  .editor__mapa {
+    height: 78vh;
+  }
+}

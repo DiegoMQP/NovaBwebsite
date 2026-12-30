@@ -1,0 +1,288 @@
+{
+  "categorias": [
+    {
+      "id": "combos",
+      "nombre": "Combos"
+    },
+    {
+      "id": "hamburguesas",
+      "nombre": "Hamburguesas"
+    },
+    {
+      "id": "boneless",
+      "nombre": "Boneless"
+    },
+    {
+      "id": "complementos",
+      "nombre": "Complementos"
+    },
+    {
+      "id": "refrescos",
+      "nombre": "Refrescos"
+    }
+  ],
+  "extras": [],
+  "productos": [
+    {
+      "id": "combo-nova",
+      "categoria": "combos",
+      "nombre": "Combo Nova",
+      "descripcion": "Hamburguesa Clásica, papas gajo o francesa y refresco.",
+      "precio": 159,
+      "imagen": "menu/combo-nova.webp",
+      "disponible": true,
+      "variantes": [
+        {
+          "id": "papas",
+          "nombre": "Tus papas",
+          "opciones": [
+            {
+              "id": "papas-gajo",
+              "nombre": "Papas gajo",
+              "precioExtra": 0
+            },
+            {
+              "id": "papas-a-la-francesa",
+              "nombre": "Papas a la francesa",
+              "precioExtra": 0
+            }
+          ]
+        },
+        {
+          "id": "refresco",
+          "nombre": "Tu refresco",
+          "opciones": [
+            {
+              "id": "pepsi",
+              "nombre": "Pepsi",
+              "precioExtra": 0
+            },
+            {
+              "id": "manzanita",
+              "nombre": "Manzanita",
+              "precioExtra": 0
+            },
+            {
+              "id": "7up",
+              "nombre": "7UP",
+              "precioExtra": 0
+            },
+            {
+              "id": "mirinda",
+              "nombre": "Mirinda",
+              "precioExtra": 0
+            }
+          ]
+        }
+      ],
+      "extras": [],
+      "ingredientes": [
+        "Queso",
+        "Cebolla",
+        "Tomate",
+        "Lechuga"
+      ],
+      "ejemploNota": "Ejemplo: sin sal, bien cocida"
+    },
+    {
+      "id": "combo-boneless",
+      "categoria": "combos",
+      "nombre": "Combo Boneless",
+      "descripcion": "Boneless, papas gajo o francesa y refresco.",
+      "precio": 165,
+      "imagen": "menu/combo-boneless.webp",
+      "disponible": true,
+      "variantes": [
+        {
+          "id": "salsa",
+          "nombre": "Salsa",
+          "opciones": [
+            {
+              "id": "bbq",
+              "nombre": "BBQ",
+              "precioExtra": 0
+            },
+            {
+              "id": "mango-habanero",
+              "nombre": "Mango habanero",
+              "precioExtra": 0
+            }
+          ]
+        },
+        {
+          "id": "papas",
+          "nombre": "Tus papas",
+          "opciones": [
+            {
+              "id": "papas-gajo",
+              "nombre": "Papas gajo",
+              "precioExtra": 0
+            },
+            {
+              "id": "papas-a-la-francesa",
+              "nombre": "Papas a la francesa",
+              "precioExtra": 0
+            }
+          ]
+        },
+        {
+          "id": "refresco",
+          "nombre": "Tu refresco",
+          "opciones": [
+            {
+              "id": "pepsi",
+              "nombre": "Pepsi",
+              "precioExtra": 0
+            },
+            {
+              "id": "manzanita",
+              "nombre": "Manzanita",
+              "precioExtra": 0
+            },
+            {
+              "id": "7up",
+              "nombre": "7UP",
+              "precioExtra": 0
+            },
+            {
+              "id": "mirinda",
+              "nombre": "Mirinda",
+              "precioExtra": 0
+            }
+          ]
+        }
+      ],
+      "extras": [],
+      "ingredientes": [],
+      "ejemploNota": "Ejemplo: la salsa aparte"
+    },
+    {
+      "id": "clasica",
+      "categoria": "hamburguesas",
+      "nombre": "Clásica",
+      "descripcion": "120 g de res 100% Angus, pan brioche, queso, cebolla, tomate y lechuga.",
+      "precio": 99,
+      "imagen": "menu/clasica.webp",
+      "disponible": true,
+      "variantes": [],
+      "extras": [],
+      "ingredientes": [
+        "Queso",
+        "Cebolla",
+        "Tomate",
+        "Lechuga"
+      ],
+      "ejemploNota": "Ejemplo: sin sal, bien cocida"
+    },
+    {
+      "id": "clasica-doble",
+      "categoria": "hamburguesas",
+      "nombre": "Clásica Doble",
+      "descripcion": "2 carnes de res 100% Angus, pan brioche, queso, cebolla, tomate y lechuga.",
+      "precio": 129,
+      "imagen": "menu/clasica-doble.webp",
+      "disponible": true,
+      "variantes": [],
+      "extras": [],
+      "ingredientes": [
+        "Queso",
+        "Cebolla",
+        "Tomate",
+        "Lechuga"
+      ],
+      "ejemploNota": "Ejemplo: sin sal, bien cocida"
+    },
+    {
+      "id": "boneless-bbq",
+      "categoria": "boneless",
+      "nombre": "Boneless BBQ",
+      "descripcion": "250 g de boneless con 150 g de papas.",
+      "precio": 149,
+      "imagen": "menu/boneless.webp",
+      "disponible": true,
+      "variantes": [],
+      "extras": [],
+      "ingredientes": [],
+      "ejemploNota": "Ejemplo: la salsa aparte"
+    },
+    {
+      "id": "boneless-mango",
+      "categoria": "boneless",
+      "nombre": "Boneless Mango Habanero",
+      "descripcion": "250 g de boneless con 150 g de papas.",
+      "precio": 149,
+      "imagen": "menu/boneless.webp",
+      "disponible": true,
+      "variantes": [],
+      "extras": [],
+      "ingredientes": [],
+      "ejemploNota": "Ejemplo: la salsa aparte"
+    },
+    {
+      "id": "papas-gajo",
+      "categoria": "complementos",
+      "nombre": "Papas Gajo",
+      "descripcion": "Orden de 200 g.",
+      "precio": 65,
+      "imagen": "menu/papas-gajo.webp",
+      "disponible": true,
+      "variantes": [],
+      "extras": [],
+      "ingredientes": [],
+      "ejemploNota": "Ejemplo: sin sal"
+    },
+    {
+      "id": "papas-francesa",
+      "categoria": "complementos",
+      "nombre": "Papas a la Francesa",
+      "descripcion": "Orden de 200 g.",
+      "precio": 65,
+      "imagen": "menu/papas-francesa.webp",
+      "disponible": true,
+      "variantes": [],
+      "extras": [],
+      "ingredientes": [],
+      "ejemploNota": "Ejemplo: sin sal"
+    },
+    {
+      "id": "refresco",
+      "categoria": "refrescos",
+      "nombre": "Refresco",
+      "descripcion": "Elige uno: Pepsi, Manzanita, 7UP o Mirinda.",
+      "precio": 20,
+      "imagen": "menu/refrescos.webp",
+      "disponible": true,
+      "variantes": [
+        {
+          "id": "refresco",
+          "nombre": "Elige tu refresco",
+          "opciones": [
+            {
+              "id": "pepsi",
+              "nombre": "Pepsi",
+              "precioExtra": 0
+            },
+            {
+              "id": "manzanita",
+              "nombre": "Manzanita",
+              "precioExtra": 0
+            },
+            {
+              "id": "7up",
+              "nombre": "7UP",
+              "precioExtra": 0
+            },
+            {
+              "id": "mirinda",
+              "nombre": "Mirinda",
+              "precioExtra": 0
+            }
+          ]
+        }
+      ],
+      "extras": [],
+      "ingredientes": [],
+      "ejemploNota": "Ejemplo: bien frío"
+    }
+  ]
+}

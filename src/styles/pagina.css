@@ -1,0 +1,745 @@
+/* ---------- Encabezado ---------- */
+.encabezado {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  padding-top: env(safe-area-inset-top);
+  background: var(--negro);
+  color: var(--blanco);
+}
+
+.encabezado__fila {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  min-height: 64px;
+}
+
+.encabezado__logo {
+  flex: none;
+  color: var(--amarillo);
+}
+
+.encabezado__logo svg {
+  width: 104px;
+  height: auto;
+}
+
+.encabezado nav {
+  display: none;
+  gap: 4px;
+  margin-left: auto;
+}
+
+.encabezado nav a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: 12px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.encabezado nav a:hover,
+.encabezado nav [aria-current] {
+  color: var(--amarillo);
+}
+
+.encabezado__numero {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  margin-left: auto;
+  padding: 6px 14px;
+  border-radius: var(--radio);
+  background: var(--amarillo);
+  color: var(--negro);
+  font-size: 1.0625rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.encabezado__numero svg {
+  width: 20px;
+}
+
+.encabezado :focus-visible,
+.grupo--combos :focus-visible,
+.cobertura :focus-visible,
+.telefono :focus-visible,
+.pie :focus-visible {
+  outline-color: var(--blanco);
+}
+
+/* ---------- Portada ---------- */
+.portada {
+  overflow: hidden;
+  background: var(--amarillo);
+}
+
+.portada__rejilla {
+  display: grid;
+  gap: 8px;
+  padding-block: 32px 24px;
+}
+
+.portada__logo {
+  width: min(100%, 560px);
+  height: auto;
+}
+
+.portada__slogan {
+  margin-top: 16px;
+  font-size: clamp(1.125rem, 1rem + 0.7vw, 1.5rem);
+  font-weight: 600;
+}
+
+.portada__servicio {
+  margin-top: 28px;
+  font-size: clamp(1.75rem, 1.3rem + 1.8vw, 2.5rem);
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+/* ---------- Número ---------- */
+.telefono {
+  container-type: inline-size;
+  margin-top: 14px;
+  padding: 20px;
+  border-radius: 18px;
+  background: var(--negro);
+  color: var(--blanco);
+}
+
+.telefono__numero {
+  display: block;
+  color: var(--amarillo);
+  font-size: clamp(2.25rem, 15.2cqi, 5.25rem);
+  font-weight: 900;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.telefono__acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.telefono__acciones .boton {
+  flex: 1 0 auto;
+  padding-inline: 18px;
+}
+
+.telefono__acciones .boton:first-child {
+  flex-grow: 3;
+}
+
+/* ---------- Hamburguesa con el anillo del logo ---------- */
+.orbita {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: min(100%, 460px);
+  aspect-ratio: 1;
+  margin: -24px auto;
+}
+
+.orbita img {
+  position: relative;
+  z-index: 1;
+  width: 74%;
+  height: auto;
+}
+
+.orbita__anillo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.orbita__anillo--frente {
+  z-index: 2;
+}
+
+.estrella {
+  position: absolute;
+  width: 11%;
+}
+
+.estrella--1 {
+  top: 13%;
+  left: 8%;
+}
+
+.estrella--2 {
+  top: 8%;
+  left: 22%;
+  width: 5%;
+}
+
+.estrella--3 {
+  right: 7%;
+  bottom: 14%;
+  width: 8%;
+}
+
+/* ---------- Menú ---------- */
+.grupo {
+  padding-block: 48px;
+}
+
+.grupo + .grupo:not(.grupo--combos + .grupo) {
+  padding-top: 0;
+}
+
+.grupo__rejilla {
+  display: grid;
+  gap: 20px;
+}
+
+.grupo h2 {
+  font-size: clamp(2rem, 1.6rem + 1.6vw, 2.75rem);
+  font-weight: 900;
+}
+
+.platillos {
+  display: grid;
+  gap: 16px;
+}
+
+.platillos li {
+  display: grid;
+}
+
+.platillo {
+  display: grid;
+  grid-template-columns: 124px 1fr;
+  overflow: hidden;
+  border: 2px solid var(--negro);
+  border-radius: 16px;
+  background: var(--blanco);
+  color: var(--negro);
+}
+
+.platillo__foto {
+  display: grid;
+  place-items: center;
+  padding: 10px;
+  background: var(--amarillo);
+}
+
+.platillo__foto img {
+  width: 100%;
+  height: 100%;
+  max-height: 150px;
+  object-fit: contain;
+  transition: transform 0.2s ease-out;
+}
+
+.platillo:hover:enabled .platillo__foto img {
+  transform: scale(1.05);
+}
+
+.platillo__texto {
+  display: flex;
+  flex-direction: column;
+  padding: 14px 14px 12px 16px;
+}
+
+.platillo__nombre {
+  font-size: 1.25rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.platillo__descripcion {
+  margin-block: 4px 12px;
+  color: var(--suave);
+  font-size: 0.9688rem;
+  line-height: 1.4;
+}
+
+.platillo__pie {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 12px;
+  margin-top: auto;
+}
+
+.platillo__precio {
+  font-size: 1.625rem;
+  font-weight: 900;
+  line-height: 1.1;
+}
+
+.platillo__agregar {
+  padding: 8px 14px;
+  border-radius: 8px;
+  background: var(--negro);
+  color: var(--blanco);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.platillo:hover:enabled .platillo__agregar {
+  background: var(--amarillo);
+  color: var(--negro);
+}
+
+.platillo:disabled {
+  opacity: 0.6;
+}
+
+/* Los combos son lo principal: banda negra y fotos grandes. */
+.grupo--combos {
+  overflow: hidden;
+  background: var(--negro);
+  color: var(--amarillo);
+}
+
+.grupo--combos .grupo__titulo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.grupo--combos h2 {
+  font-size: clamp(2.5rem, 2rem + 2.4vw, 4rem);
+}
+
+.grupo__planeta {
+  width: 84px;
+  height: auto;
+}
+
+.grupo--combos .platillo {
+  grid-template: auto 1fr / 1fr;
+  border-color: var(--amarillo);
+}
+
+.grupo--combos .platillo__foto img {
+  height: 210px;
+  max-height: none;
+}
+
+.grupo--combos .platillo__texto {
+  padding: 18px;
+}
+
+.grupo--combos .platillo__nombre {
+  font-size: 1.5rem;
+}
+
+.grupo--combos .platillo__precio {
+  font-size: 2.125rem;
+}
+
+/* ---------- Cobertura ---------- */
+.cobertura {
+  padding-block: 48px;
+  background: var(--negro);
+  color: var(--blanco);
+}
+
+.cobertura__rejilla,
+.cobertura__datos,
+.cobertura__respuesta {
+  display: grid;
+  align-content: start;
+  gap: 18px;
+}
+
+.cobertura__rejilla {
+  gap: 28px;
+}
+
+.cobertura h2 {
+  color: var(--amarillo);
+  font-size: clamp(2.125rem, 1.6rem + 2vw, 3.25rem);
+  font-weight: 900;
+}
+
+/* Precios por colonia: sirven de simbología del mapa y se abren para ver la lista. */
+.tarifa {
+  border-bottom: 1px solid #444;
+}
+
+.tarifa summary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 56px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.tarifa summary::-webkit-details-marker {
+  display: none;
+}
+
+.tarifa summary::after {
+  width: 10px;
+  height: 10px;
+  margin: -4px 4px 0 0;
+  border: solid currentColor;
+  border-width: 0 3px 3px 0;
+  transform: rotate(45deg);
+  content: '';
+}
+
+.tarifa[open] summary::after {
+  margin-top: 6px;
+  transform: rotate(-135deg);
+}
+
+.tarifa i {
+  width: 26px;
+  height: 26px;
+  border: 2px solid var(--blanco);
+  border-radius: 6px;
+}
+
+.tarifa strong {
+  font-size: 1.625rem;
+  font-weight: 900;
+  line-height: 1.1;
+}
+
+.tarifa span {
+  margin-left: auto;
+}
+
+.tarifa p {
+  padding-bottom: 14px;
+  font-size: 0.9688rem;
+}
+
+.cobertura__gratis {
+  padding: 14px 16px;
+  border-radius: var(--radio);
+  background: var(--amarillo);
+  color: var(--negro);
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+.cobertura__gratis strong {
+  font-size: 1.375rem;
+  font-weight: 900;
+}
+
+.buscador__caja {
+  position: relative;
+}
+
+.buscador__nota {
+  margin-top: 8px;
+  font-size: 0.9375rem;
+}
+
+.sugerencias {
+  position: absolute;
+  inset: calc(100% + 4px) 0 auto;
+  z-index: 5;
+  max-height: 290px;
+  overflow-y: auto;
+  border: 2px solid var(--negro);
+  border-radius: var(--radio);
+  background: var(--blanco);
+  color: var(--negro);
+}
+
+.sugerencias li {
+  display: flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 8px 14px;
+  cursor: pointer;
+}
+
+.sugerencias small {
+  flex: none;
+  margin-left: auto;
+  padding-left: 12px;
+  font-size: 0.9375rem;
+}
+
+/* En el carrito la lista empuja el contenido, para que el pie no la tape. */
+.dialogo .sugerencias {
+  position: static;
+  max-height: 240px;
+  margin-top: 4px;
+}
+
+.sugerencias li:hover,
+.sugerencias [aria-selected='true'] {
+  background: var(--amarillo);
+}
+
+.cobertura__mapa {
+  min-width: 0;
+  scroll-margin-top: 80px;
+}
+
+.cobertura__respuesta {
+  margin-top: 14px;
+}
+
+.resultado {
+  padding: 14px 16px;
+  border-radius: var(--radio);
+  background: var(--amarillo);
+  color: var(--negro);
+  line-height: 1.4;
+}
+
+.resultado strong {
+  display: block;
+  font-size: 1.1875rem;
+  font-weight: 800;
+}
+
+.resultado--no {
+  background: var(--blanco);
+  box-shadow: inset 0 0 0 2px var(--error);
+}
+
+.mapa {
+  position: relative;
+  z-index: 0;
+  aspect-ratio: 1;
+  border-radius: 16px;
+  background: #f2efe9;
+  color: var(--negro);
+}
+
+.mapa--cargando {
+  display: grid;
+  place-items: center;
+}
+
+.mapa.leaflet-container {
+  background: #f2efe9;
+  font: inherit;
+  cursor: pointer;
+}
+
+.mapa .leaflet-control-attribution {
+  font-size: 0.75rem;
+}
+
+.mapa .leaflet-bar a {
+  width: 40px;
+  height: 40px;
+  color: var(--negro);
+  line-height: 40px;
+}
+
+/* La selección se marca con el contorno, no con el recuadro del navegador. */
+.mapa path:focus {
+  outline: none;
+}
+
+.mapa .mapa__nombre {
+  border: 0;
+  background: var(--negro);
+  color: var(--blanco);
+  font: inherit;
+  font-size: 0.9375rem;
+  font-weight: 700;
+}
+
+.mapa .mapa__nombre::before {
+  display: none;
+}
+
+.marca-cliente svg {
+  overflow: visible;
+  fill: var(--negro);
+  stroke: var(--blanco);
+  stroke-width: 2.5;
+}
+
+.marca-cliente circle {
+  fill: var(--amarillo);
+}
+
+/* ---------- Cierre y pie ---------- */
+.cierre {
+  padding-block: 56px;
+  background: var(--amarillo);
+}
+
+.cierre__rejilla {
+  display: grid;
+  gap: 36px;
+}
+
+.cierre h2 {
+  font-size: clamp(2.125rem, 1.6rem + 2.4vw, 3.5rem);
+  font-weight: 900;
+}
+
+.pasos {
+  display: grid;
+  gap: 18px;
+  counter-reset: paso;
+}
+
+.pasos li {
+  display: grid;
+  grid-template-columns: 52px 1fr;
+  counter-increment: paso;
+}
+
+.pasos li::before {
+  grid-row: span 2;
+  font-size: 2.75rem;
+  font-weight: 900;
+  line-height: 1;
+  content: counter(paso);
+}
+
+.pasos strong {
+  font-size: 1.25rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.pie {
+  padding-block: 28px calc(100px + env(safe-area-inset-bottom));
+  background: var(--negro);
+  color: var(--blanco);
+}
+
+.pie__fila {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 32px;
+}
+
+.pie svg {
+  flex-basis: auto;
+  width: 120px;
+  height: auto;
+  color: var(--amarillo);
+}
+
+.pie a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 700;
+}
+
+.grupo__gratis {
+  margin-top: -8px;
+  color: var(--blanco);
+  font-size: 1.1875rem;
+  font-weight: 700;
+}
+
+@media (min-width: 640px) {
+  .platillos {
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .grupo--combos .platillo__foto img {
+    height: 260px;
+  }
+}
+
+@media (min-width: 1000px) {
+  .encabezado nav {
+    display: flex;
+  }
+
+  .encabezado__numero {
+    margin-left: 0;
+    font-size: 1.1875rem;
+  }
+}
+
+@media (min-width: 860px) {
+  .cobertura {
+    padding-block: 72px;
+  }
+
+  .cobertura__rejilla {
+    grid-template-columns: minmax(320px, 5fr) 7fr;
+    gap: 56px;
+  }
+
+  .portada__rejilla {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 40px;
+    padding-block: 40px;
+  }
+
+  .orbita {
+    width: 100%;
+    max-width: 580px;
+    margin-block: -20px;
+  }
+
+  .grupo {
+    padding-block: 72px;
+  }
+
+  .platillo {
+    grid-template-columns: 200px 1fr;
+  }
+
+  .platillo__foto img {
+    max-height: 170px;
+  }
+
+  .platillo__texto {
+    padding: 20px;
+  }
+
+  .platillo__nombre {
+    font-size: 1.4375rem;
+  }
+
+  .platillo__descripcion {
+    font-size: 1rem;
+  }
+
+  .grupo--combos .platillo__texto {
+    padding: 24px;
+  }
+
+  .grupo__planeta {
+    width: 130px;
+  }
+
+  .cierre__rejilla {
+    grid-template-columns: 1.25fr 1fr;
+    align-items: center;
+    gap: 72px;
+  }
+
+  .pie {
+    padding-block: 32px;
+  }
+
+  .pie a {
+    margin-left: auto;
+  }
+}

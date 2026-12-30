@@ -1,0 +1,226 @@
+/* Los colores llegan como variables desde restaurant.config.js (ver lib/tema.js). */
+:root {
+  color-scheme: light;
+  --tinta: var(--negro);
+  --fondo: var(--blanco);
+  --linea: #d9d9d9;
+  --suave: #4a4a4a;
+  --tenue: #fff3dc;
+  --error: #b3141b;
+  --radio: 10px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 76px;
+  -webkit-text-size-adjust: 100%;
+}
+
+html.sin-scroll {
+  overflow: hidden;
+}
+
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--tinta);
+  font: 500 1rem/1.5 'Exo 2 Variable', system-ui, sans-serif;
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+ol,
+dl,
+dd,
+fieldset {
+  margin: 0;
+  padding: 0;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+fieldset {
+  border: 0;
+  min-width: 0;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+h2 {
+  font-size: clamp(1.5rem, 1.3rem + 1vw, 2.1rem);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 3px;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: 0;
+  background: none;
+  padding: 0;
+  text-align: inherit;
+  touch-action: manipulation;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+:focus-visible {
+  outline: 3px solid var(--tinta);
+  outline-offset: 3px;
+}
+
+section:focus {
+  outline: none;
+}
+
+.contenedor {
+  width: 100%;
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-inline: max(20px, env(safe-area-inset-left)) max(20px, env(safe-area-inset-right));
+}
+
+.boton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 52px;
+  padding: 10px 24px;
+  border-radius: var(--radio);
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+  transition: transform 0.12s;
+}
+
+.boton:active {
+  transform: scale(0.97);
+}
+
+.boton--amarillo {
+  background: var(--amarillo);
+  color: var(--negro);
+}
+
+.boton--negro {
+  background: var(--negro);
+  color: var(--blanco);
+}
+
+.boton--contorno {
+  border: 2px solid currentColor;
+}
+
+.boton:disabled {
+  opacity: 0.5;
+}
+
+.enlace {
+  min-height: 44px;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.campo {
+  display: block;
+}
+
+.campo > label,
+.campo > span,
+legend {
+  display: block;
+  padding: 0;
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+
+.campo input,
+.campo textarea {
+  width: 100%;
+  min-height: 50px;
+  padding: 12px 14px;
+  border: 2px solid var(--linea);
+  border-radius: var(--radio);
+  background: #fff;
+  color: var(--negro);
+  font-size: 1rem;
+}
+
+.campo textarea {
+  resize: vertical;
+}
+
+.campo input:focus,
+.campo textarea:focus {
+  border-color: var(--tinta);
+  outline: 2px solid var(--tinta);
+  outline-offset: 0;
+}
+
+.campo [aria-invalid='true'] {
+  border-color: var(--error);
+}
+
+::placeholder {
+  color: #6b6b6b;
+  opacity: 1;
+}
+
+.error {
+  margin-top: 6px;
+  color: var(--error);
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+
+.ayuda {
+  margin-top: 8px;
+  color: var(--suave);
+  font-size: 0.9375rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
